@@ -1,0 +1,2 @@
+C:/Users/stelv/Downloads/Final/front-end_App/android/app/.cxx/Debug/5j645t2m/arm64-v8a/CMakeFiles/edit_cache.dir
+C:/Users/stelv/Downloads/Final/front-end_App/android/app/.cxx/Debug/5j645t2m/arm64-v8a/CMakeFiles/rebuild_cache.dir
